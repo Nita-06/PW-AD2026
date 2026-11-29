@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    color: white;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Contenedor principal */
+.app-container {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Imagen de fondo ocupando toda la pantalla */
+.imagen-fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+/* Capa oscura encima de la imagen para leer mejor */
+.degradado-fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.65);
+    z-index: 2;
+}
+
+/* Barra superior */
+.encabezado {
+    position: relative;
+    z-index: 3;
+    padding: 20px 40px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-netflix {
+    color: #e50914;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.botones-der {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stat-item {
+    border: 1px solid white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0.7);
+    font-size: 14px;
+}
+
+.Inc-ses {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Contenido del centro */
+.contenido-principal {
+    position: relative;
+    z-index: 3;
+    max-width: 750px;
+    margin: 80px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.nav-center h1 {
+    font-size: 42px;
+    margin-bottom: 16px;
+}
+
+.texto-bajo .r1 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.texto-bajo .r2 {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.input-email {
+    width: 300px;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 6px;
+}
+
+.comenzar {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.comenzar:hover,
+.Inc-ses:hover {
+    background-color: #b20710;
+}
